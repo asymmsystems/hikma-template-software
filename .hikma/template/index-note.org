@@ -1,0 +1,25 @@
+#+title: ${title}
+#+filetags: :note:index:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: index
+:STATUS: %^{Status|in-progress|completed|reviewed}
+:END:
+
+* ${title}
+
+* Overview
+** Prompt :noexport:
+   Why does this index exist? What topics does it connect?
+
+* References
+** Prompt :noexport:
+   External sources or materials (if any).
+
+* Context
+** Prompt :noexport:
+   Related index notes in the Zettelkasten.
+- [[id:xxx][Index Note 1]]

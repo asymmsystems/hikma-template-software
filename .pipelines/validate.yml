@@ -1,0 +1,37 @@
+name: Validate Architecture Project
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Install Hikma CLI
+      run: |
+        curl -L https://github.com/hikma-org/hikma-cli/releases/latest/download/hikma-linux-amd64 -o hikma
+        chmod +x hikma
+        sudo mv hikma /usr/local/bin/
+    
+    - name: Validate Project Structure
+      run: |
+        hikma validate --strict
+        make validate
+    
+    - name: Check Compliance
+      run: make compliance-check
+    
+    - name: Generate Metrics
+      run: make metrics
+    
+    - name: Upload Reports
+      uses: actions/upload-artifact@v3
+      with:
+        name: project-reports
+        path: reports/
+        

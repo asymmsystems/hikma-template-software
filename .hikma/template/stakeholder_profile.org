@@ -1,0 +1,37 @@
+#+title: Stakeholder: %^{Name}
+#+filetags: :stakeholder:
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:NAME: %^{Name}
+:ROLE: %^{Role/Title}
+:DEPARTMENT: %^{Department}
+:INFLUENCE: %^{Influence|High|Medium|Low}
+:INTEREST: %^{Interest|High|Medium|Low}
+:ATTITUDE: %^{Attitude|Champion|Supportive|Neutral|Resistant|Blocker}
+:END:
+
+* Contact Information
+- Email: %^{Email}
+- Phone: %^{Phone}
+- Preferred Contact: %^{Method|Email|Phone|Teams|In-person}
+
+* Engagement Strategy
+Based on influence/interest matrix: %^{Strategy|Manage Closely|Keep Satisfied|Keep Informed|Monitor}
+
+* Key Concerns
+- %?
+
+* Decision Authority
+- Budget approval: %^{Budget Authority|Yes|No|Up to $X}
+- Technical decisions: %^{Tech Authority|Yes|No|Advisory}
+- Timeline changes: %^{Timeline Authority|Yes|No|Input only}
+
+* Communication Preferences
+- Frequency: %^{Frequency|Daily|Weekly|Bi-weekly|Monthly}
+- Detail level: %^{Detail|Executive Summary|Detailed|Technical}
+- Format: %^{Format|Email|Presentation|Report|Dashboard}
+
+* Engagement History
+** %<%Y-%m-%d %a> - Initial stakeholder analysis
+- Identified as key stakeholder for project

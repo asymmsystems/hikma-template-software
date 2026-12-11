@@ -1,0 +1,29 @@
+# Backups and temporary files
+backups/
+*~
+\#*#
+.#*
+*.tmp
+*.bak
+
+# Generated files
+.index
+.todos
+agenda-*.html
+project-report-*
+diagrams/generated/
+
+# Emacs
+.org-id-locations
+org-roam.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+.env
+.secrets/

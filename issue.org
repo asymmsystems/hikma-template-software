@@ -1,0 +1,34 @@
+#+title: Issues Register
+#+filetags: :issues:
+
+* Bugs
+** Critical Bugs
+#+BEGIN: columnview :id global :match "+bug+PRIORITY=\"A\""
+#+END:
+
+** All Bugs
+#+INCLUDE: "issues/bugs/*.org" :lines 1-10
+
+* Risks
+** High Priority Risks
+#+BEGIN: columnview :id global :match "+risk+RISK_SCORE>6"
+#+END:
+
+** Risk Matrix
+| | Low Impact | Medium Impact | High Impact |
+|---+------------+---------------+-------------|
+| High Prob | | | [[file:issues/risks/RISK-001.org][RISK-001]] |
+| Med Prob | | | |
+| Low Prob | | | |
+
+* Technical Debt
+** Debt by Category
+| Category | Count | Est. Effort | Priority |
+|----------+-------+-------------+----------|
+| Architecture | 3 | 40h | High |
+| Code | 7 | 20h | Medium |
+| Testing | 2 | 10h | Low |
+
+** High Priority Items
+#+INCLUDE: "issues/tech-debt/TD-*.org" :lines 1-5
+

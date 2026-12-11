@@ -1,0 +1,15 @@
+#+title: Note: %^{Title}
+#+filetags: :note:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: note
+:END:
+
+* Content
+%?
+
+* Related Links
+- 

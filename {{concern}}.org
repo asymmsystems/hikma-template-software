@@ -12,32 +12,73 @@
 :END_DATE: %^{End Date}
 :END:
 
+
+
+
+
+
 * Overview
 %?  ;; Brief project description
 
-* Key Metrics
-- Progress: 
-- Risks: 
-- Milestones: 
+* Project Vitals
+** Status: {{status}}
+** Health: 🟢 Green | 🟡 Yellow | 🔴 Red
+** Progress: [0%]
+** Budget Utilization: [0%]
 
-* Risk Register
-| Risk | Probability | Impact | Mitigation | Owner | Status |
+* Key Metrics # HOW TO POPULATE THIS?
+| Metric                | Target | Current | Status |
+|-----------------------+--------+---------+--------|
+| Milestone Completion  |        |         |        |
+| Budget Variance       |        |         |        |
+| Risk Score            |        |         |        |
+| Technical Debt Score  |        |         |        |
+| Stakeholder Satisfaction |     |         |        |
 
-* Dependencies
-| Dependency | Type | Status | Contact | Notes |
 
-* Technical Debt
-| Item | Impact | Effort | Priority | Notes |
+** This Week's Priorities
+1. 
+2. 
+3. 
 
+* Risk Snapshot
+| Risk | Probability | Impact | Status | Mitigation | Owner |
+|------+-------------+--------+--------+------------+-------|
+|      |             |        |        |            |       |
+
+* Upcoming Deadlines
+#+BEGIN: clocktable :scope agenda :maxlevel 2 :fileskip0 t :tstart "<-1w>" :tend "<+2w>"
+#+END:
+
+* Recent Updates
+- %<%Y-%m-%d %a>: Project initiated
+
+* Current Sprint/Phase # MUST BE EXTRACTED FROM plan.org
+** Active Milestones
+- [ ] Milestone 1 [0%]
+- [ ] Milestone 2 [0%]
+
+* Quick Links
+** Documentation
+- [[file:architecture.org][📐 Architecture Overview]]
+- [[file:adr.org][📋 Architecture Decisions]]
+- [[file:issue.org][⚠️ Issues ]]
+
+** Work Management  
+- [[file:tasks.org][✓ Tasks Overview]]
+- [[file:meetings.org][👥 Meetings]]
+- [[file:governance.org][🔍 Governance]]
+
+** Analysis & Metrics
+- [[file:rcas.org][🔬 Root Cause Analyses]]
+- [[file:metrics.org][📊 Metrics Dashboard]]
+
+** Resources
+- [[file:stakeholder.org][👤 Stakeholder Matrix]]
+- [[file:email.org][📧 Email Archive]]
+- [[file:note.org][📝 Notes]]
 
 * Links to Artifacts
-- [[file:architecture.org][Architecture Overview]]
-- [[file:adrs.org][ADRs Overview]]
-- [[file:rcas.org][RCAs Overview]]
-- [[file:tasks.org][Tasks Overview]]
-- [[file:meetings.org][Meetings Overview]]
-- [[file:emails.org][Emails Overview]]
-- [[file:notes.org][Notes Overview]]
 - Resources Directory: [[file:resources/][Resources]]
 - Code Directory: [[file:code/][Codebases]]
 
@@ -49,6 +90,6 @@
 * Notes
 - 
 
-
 * Log
 - %<%Y-%m-%d %H:%M:%S> - {{__concern__}} started
+

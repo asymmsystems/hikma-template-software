@@ -1,0 +1,30 @@
+#+title: System Dependencies
+#+filetags: :architecture:dependencies:
+
+* Dependency Map
+#+begin_src plantuml :file ../diagrams/generated/system-dependencies.png
+@startuml
+[Our System] --> [Auth Service]
+[Our System] --> [Database]
+[Our System] --> [Message Queue]
+[Auth Service] --> [LDAP]
+@enduml
+#+end_src
+
+* Dependency Register
+| System | Version | Criticality | SLA | Owner | Notes |
+|--------+---------+-------------+-----+-------+-------|
+| Auth Service | 2.1 | Critical | 99.9% | Security Team | |
+| PostgreSQL | 14.2 | Critical | 99.95% | DBA Team | |
+| Redis | 6.2 | Medium | 99% | Platform | Cache only |
+
+* Health Checks
+| Dependency | Endpoint | Expected Response | Frequency |
+|------------+----------+-------------------+-----------|
+| Auth Service | /health | 200 OK | 30s |
+
+* Contingency Plans
+** Auth Service Unavailable
+1. Fall back to cache
+2. After 5 min, enable offline mode
+3. Log all failed auth attempts for replay
