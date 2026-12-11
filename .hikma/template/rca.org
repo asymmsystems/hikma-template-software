@@ -1,0 +1,39 @@
+#+title: RCA: %^{Incident Title}
+#+filetags: :rca:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: rca
+:INCIDENT_DATE: %<%Y-%m-%d %H:%M>
+:REPORTER: %^{Reporter}
+:SEVERITY: %^{Severity|High|Medium|Low}
+:STATUS: %^{Status|in-progress|completed}
+:END:
+
+* Problem Statement
+%?
+
+* Timeline
+- 
+
+* Root Causes (5 Whys)
+- Why 1: 
+- 
+
+* Contributing Factors
+- 
+
+* Corrective Actions
+** TODO Action 1
+DEADLINE: %^t
+
+* Preventive Measures
+- 
+
+* Lessons Learned
+- 
+
+* References
+- 

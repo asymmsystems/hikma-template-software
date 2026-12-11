@@ -1,0 +1,53 @@
+#+title: Review: %^{Type|Architecture|Code|Security} - %^{Title}
+#+filetags: :governance:review:
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:REVIEW_ID: %^{Type|AR|CR|SR}-%^{Number}
+:TYPE: %\1
+:ARTIFACT: %^{Artifact Being Reviewed}
+:REVIEWER: %^{Lead Reviewer}
+:STATUS: %^{Status|scheduled|in-progress|completed}
+:DECISION: %^{Decision|approved|conditional|rejected|deferred}
+:END:
+
+* Summary
+%?
+
+* Review Checklist
+** Architecture Reviews
+- [ ] Aligns with principles
+- [ ] Standards compliance
+- [ ] Scalability addressed
+- [ ] Security considered
+- [ ] Patterns consistent
+
+** Code Reviews  
+- [ ] Functionality correct
+- [ ] Tests adequate
+- [ ] Documentation complete
+- [ ] Performance acceptable
+- [ ] Security validated
+
+* Findings
+** Must Fix
+| Finding | Severity | Owner | Due Date |
+|---------+----------+-------+----------|
+|         |          |       |          |
+
+** Should Fix
+| Finding | Severity | Owner | Due Date |
+|---------+----------+-------+----------|
+|         |          |       |          |
+
+** Consider
+- 
+
+* Decision Record
+- Decision: {{decision}}
+- Conditions: 
+- Date: %<%Y-%m-%d>
+- Approvers: 
+
+* Follow-up Actions
+- [ ]

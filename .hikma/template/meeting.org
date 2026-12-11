@@ -1,0 +1,40 @@
+#+title: Meeting: %^{Title}
+#+filetags: :meeting:minutes:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: meeting
+:DATE: %<%Y-%m-%d %H:%M>
+:ATTENDEES: %^{Attendees}
+:LOCATION: %^{Location}
+:CONCERN: %^{Concern}
+:STATUS: %^{Status|scheduled|completed}
+:END:
+
+* Purpose
+%?
+
+* Preparation
+- 
+
+* Expected Outcome
+
+* Agenda
+- 
+
+* Minutes
+- 
+
+* Action Items
+** TODO %^{Action Item}
+SCHEDULED: %^{Scheduled}
+DEADLINE: %^t
+
+* Notes
+- 
+
+* Next Steps
+- Next meeting: 
+- Key deadlines: 

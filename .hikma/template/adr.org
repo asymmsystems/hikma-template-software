@@ -1,0 +1,31 @@
+#+title: ADR: %^{Title}
+#+filetags: :adr:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: adr
+:STATUS: %^{Status|proposed|accepted|deprecated|superseded}
+:DECIDERS: %^{Deciders}
+:SUPERSEDED_BY: %^{Superseded By ID}
+:END:
+
+* Context
+%?
+
+* Decision Drivers
+- 
+
+* Considered Options
+- 
+
+* Decision
+
+* Consequences
+- Positive: 
+- Negative: 
+- Neutral: 
+
+* References
+- 

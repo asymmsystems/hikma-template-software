@@ -1,0 +1,37 @@
+#+title: ${title}
+#+filetags: :note:concept:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: %^{Type|fleeting|permanent|literature|project}
+:AUTHORS: %^{Authors}
+:ROAM_REFS: %(init/org-roam-capture-refs)
+:KEYWORDS: %^{Keywords}
+:STATUS: %^{Status|in-progress|completed|reviewed}
+:END:
+
+* ${title}
+
+* Summary
+** Prompt :noexport:
+   What is the core idea or concept?
+
+* Questions
+** Prompt :noexport:
+   What questions does this concept raise?
+
+* Thoughts
+** Prompt :noexport:
+   Personal reflections or connections to other ideas.
+
+* References
+** Prompt :noexport:
+   Sources or external materials.
+- 
+
+* Context
+** Prompt :noexport:
+   Related notes in the Zettelkasten.
+- [[id:xxx][Related Note Title]]

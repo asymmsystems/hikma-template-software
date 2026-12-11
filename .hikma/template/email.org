@@ -1,0 +1,22 @@
+#+title: Email: %^{Subject}
+#+filetags: :email:
+#+created: %<%Y-%m-%d %H:%M:%S>
+#+updated: %<%Y-%m-%d %H:%M:%S>
+
+:PROPERTIES:
+:ID: %(org-id-new)
+:TYPE: email
+:SUBJECT: %\1
+:FROM: %^{From}
+:TO: %^{To}
+:DATE_SENT: %^{Date Sent|%<%Y-%m-%d %H:%M:%S>}
+:STATUS: %^{Status|sent|archived}
+:END:
+
+* Summary
+%?
+
+* Body
+
+* Attachments
+- 
